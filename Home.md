@@ -6,4 +6,6 @@ Welcome to the 2016_1c_trabajo_practico-solar_tracker wiki!
 
 [[Arduino Bluetooth Basic Tutorial Instructables|http://www.instructables.com/id/Arduino-Bluetooth-Basic-Tutorial/]]
 
-[[Kicad librarys|https://github.com/KiCad]]
+[[Mecánica del panel|http://movimientomath.blogspot.com.ar/2016/01/momento-de-inercia-de-una-placa.html/]]
+
+[[Introducción al calculo de engranajes|https://www.precisionmicrodrives.com/application-notes/ab-024-introductory-gear-equations/]]
