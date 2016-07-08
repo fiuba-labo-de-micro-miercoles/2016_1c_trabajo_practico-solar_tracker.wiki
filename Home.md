@@ -1,4 +1,4 @@
-#**¡¡The project is under the table!!**
+#**The project is under the table!!**
 
 Welcome to the 2016_1c_trabajo_practico-solar_tracker wiki!
 
