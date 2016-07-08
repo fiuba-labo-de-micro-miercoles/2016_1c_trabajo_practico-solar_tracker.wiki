@@ -1,3 +1,5 @@
+#**¡¡The project is under the table!!**
+
 Welcome to the 2016_1c_trabajo_practico-solar_tracker wiki!
 
 [[Preliminary feasibility analysis done by EIA|http://www.eia.gov/todayinenergy/detail.cfm?id=18871]]
